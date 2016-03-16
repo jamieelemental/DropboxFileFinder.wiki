@@ -3,6 +3,7 @@ Welcome to the DropboxFileFinder wiki!
 I found when using Dropbox on mac, it would upload empty copies of files beginning with '._' for example:
 
 Photo.jpg
+<br/>
 ._Photo.jpg
 
 It did this for all my dropbox files, doubling the files in my dropbox. 
