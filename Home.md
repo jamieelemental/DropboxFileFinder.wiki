@@ -1,0 +1,21 @@
+Welcome to the DropboxFileFinder wiki!
+
+I found when using Dropbox on mac, it would upload empty copies of files beginning with '._' for example:
+
+Photo.jpg
+._Photo.jpg
+
+It did this for all my dropbox files, doubling the files in my dropbox. 
+
+This program is designed to seek out those files in your dropbox folder (PC, Dropbox desktop), and let you choose and delete them. 
+
+Instructions
+============
+Run through visual studio or compile yourself and run. 
+
+Open program
+Select dropbox folder
+Let it find the files
+Choose files to delete or delete all
+
+Done!
