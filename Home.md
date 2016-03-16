@@ -14,9 +14,11 @@ Instructions
 ============
 Run through visual studio or compile yourself and run. 
 
-Open program
-Select dropbox folder
-Let it find the files
-Choose files to delete or delete all
+<ul>
+<li>Open program</li>
+<li>Select dropbox folder</li>
+<li>Let it find the files</li>
+<li>Choose files to delete or delete all</li>
 
-Done!
+<li>Done!</li>
+</ul>
